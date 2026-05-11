@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login Page</title>
+
+<style>
+
+/* Basic styling to center the form */
+
+body {
+
+font-family: Arial, sans-serif;
+
+background-color: #f4f4f9;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+height: 100vh;
+
+margin: 0;
+
+}
+
+
+
+/* Container for the login form */
+
+.login-container {
+
+background: #fff;
+
+padding: 2rem;
+
+border-radius: 8px;
+
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+width: 100%;
+
+max-width: 400px;
+
+}
+
+
+
+h2 {
+
+text-align: center;
+
+color: #333;
+
+margin-bottom: 1.5rem;
+
+}
+
+
+
+/* Styling input fields */
+
+.form-group {
+
+margin-bottom: 1rem;
+
+}
+
+
+
+label {
+
+display: block;
+
+margin-bottom: 0.5rem;
+
+color: #666;
+
+}
+
+
+
+input[type="text"],
+
+input[type="password"] {
+
+width: 100%;
+
+padding: 10px;
+
+border: 1px solid #ccc;
+
+border-radius: 4px;
+
+box-sizing: border-box; /* Ensures padding doesn't affect width */
+
+}
+
+
+
+/* Submit button styling */
+
+button {
+
+width: 100%;
+
+padding: 10px;
+
+background-color: #007bff;
+
+border: none;
+
+color: white;
+
+font-size: 1rem;
+
+border-radius: 4px;
+
+cursor: pointer;
+
+margin-top: 1rem;
+
+}
+
+
+
+button:hover {
+
+background-color: #0056b3;
+
+}
+
+
+
+/* Additional options: Remember me & Forgot Password */
+
+.options {
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+font-size: 0.85rem;
+
+margin-top: 1rem;
+
+}
+
+
+
+.options a {
+
+color: #007bff;
+
+text-decoration: none;
+
+}
+
+
+
+.options a:hover {
+
+text-decoration: underline;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<div class="login-container">
+
+<h2>Login</h2>
+
+<form action="login" method="POST">
+
+<div class="form-group">
+
+<label for="username">Username</label>
+
+<input type="text" id="username" name="username" placeholder="Enter Username" required>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label for="password">Password</label>
+
+<input type="password" id="password" name="password" placeholder="Enter Password" required>
+
+</div>
+
+
+
+<div class="options">
+
+<label>
+
+<input type="checkbox" name="remember"> Remember me
+
+</label>
+
+<a href="signup.html">Forgot password?</a>
+
+</div>
+
+
+
+<button type="submit">Login</button>
+
+</form>
+
+</div>
+
+
+
+</body>
+
+</html>

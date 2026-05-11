@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinesh Shankar P | Backend Developer</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Space+Mono&display=swap');
+
+        :root {
+            --bg: #050505;
+            --accent: #00ff41; /* Terminal Green */
+            --text-main: #ffffff;
+            --text-dim: #888888;
+            --card-bg: #111111;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Subtle Scanline Effect */
+        body::before {
+            content: " ";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), 
+                        linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            background-size: 100% 4px, 3px 100%;
+            z-index: 1000;
+            pointer-events: none;
+        }
+
+        nav {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            width: 100%;
+        }
+
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 10%;
+        }
+
+        .terminal-text {
+            font-family: 'Space Mono', monospace;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 10vw, 6rem);
+            line-height: 0.9;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+        }
+
+        .hero-desc {
+            max-width: 600px;
+            color: var(--text-dim);
+            font-size: 1.2rem;
+        }
+
+        /* Bento Grid Skills */
+        .section-title {
+            padding: 0 10%;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            padding: 0 10% 10rem;
+        }
+
+        .grid-item {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 4px;
+            border-left: 1px solid #222;
+            transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .grid-item:hover {
+            border-left: 4px solid var(--accent);
+            background: #161616;
+            transform: scale(1.02);
+        }
+
+        .grid-item h3 {
+            font-family: 'Space Mono', monospace;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        /* Projects Section */
+        .projects {
+            padding: 0 10% 10rem;
+        }
+
+        .project-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #222;
+            padding: 3rem 0;
+            text-decoration: none;
+            color: inherit;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            padding-left: 2rem;
+            color: var(--accent);
+        }
+
+        .project-num {
+            font-family: 'Space Mono', monospace;
+            font-size: 1rem;
+            color: var(--text-dim);
+        }
+
+        .project-name {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .project-tech {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--text-dim);
+        }
+
+        @media (max-width: 768px) {
+            .grid-container { grid-template-columns: 1fr 1fr; }
+            .project-name { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">D_SHANKAR.SYS [cite: 1]</div>
+        <div style="font-size: 0.8rem; color: var(--text-dim);">KARUR, IN [cite: 11]</div>
+    </nav>
+
+    <section class="hero">
+        <p class="terminal-text">>profile...</p>
+        <h1>Dinesh<br>Shankar</h1>
+        <p class="hero-desc">
+            Aspiring Java Backend Developer specializing in scalable systems, [cite: 7, 8] 
+            currently architecting solutions at VSB Engineering College. [cite: 11]
+        </p>
+    </section>
+
+    <h2 class="section-title">// Core_Stack [cite: 12]</h2>
+    <div class="grid-container">
+        <div class="grid-item">
+            <h3>01. Languages</h3>
+            <p>Java (Core + OOPs), [cite: 13, 18] <br>SQL [cite: 13, 15]</p>
+        </div>
+        <div class="grid-item">
+            <h3>02. Backend</h3>
+            <p>JDBC, Servlets, [cite: 14] <br>Spring Boot (Learning) [cite: 18]</p>
+        </div>
+        <div class="grid-item">
+            <h3>03. Frontend</h3>
+            <p>HTML5, CSS3, [cite: 16] <br>JavaScript [cite: 16]</p>
+        </div>
+        <div class="grid-item">
+            <h3>04. Systems</h3>
+            <p>MySQL, REST APIs,  <br>Apache Tomcat [cite: 17]</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">// Projects [cite: 24]</h2>
+    <section class="projects">
+        <a href="#" class="project-card">
+            <span class="project-num">01</span>
+            <span class="project-name">Library Management</span>
+            <span class="project-tech">JAVA / JDBC / MYSQL [cite: 25, 27]</span>
+        </a>
+        <a href="#" class="project-card">
+            <span class="project-num">02</span>
+            <span class="project-name">Auth Web App</span>
+            <span class="project-tech">SERVLETS / TOMCAT [cite: 28, 31]</span>
+        </a>
+        <a href="#" class="project-card">
+            <span class="project-num">03</span>
+            <span class="project-name">Event Manager</span>
+            <span class="project-tech">JS / LOCAL STORAGE [cite: 32, 34]</span>
+        </a>
+    </section>
+
+    <footer style="padding: 5rem 10%; border-top: 1px solid #222; text-align: center;">
+        <p class="terminal-text">Ready to build the backend of tomorrow?</p>
+        <p style="color: var(--text-dim);">[cite: 5] dineshshankar156@gmail.com | +91-8870525675 [cite: 2]</p>
+    </footer>
+
+</body>
+</html>
